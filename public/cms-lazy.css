@@ -73,6 +73,19 @@ dialog.search .result-content {
     font-size: 0.8rem;
 }
 
+dialog.search .search-status {
+    margin: 1rem 1rem 0;
+    padding: 0.75rem 1rem;
+    border-inline-start: 0.25rem solid var(--pico-muted-border-color);
+    border-radius: var(--pico-border-radius);
+    color: var(--pico-muted-color);
+    background: var(--pico-muted-background-color);
+}
+
+dialog.search .search-status:empty {
+    display: none;
+}
+
 dialog.search .load-more {
     display: block;
     margin: 1rem auto;
